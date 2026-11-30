@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | 운영체제 | [operating-system](operating-system/) | 8 |
 | 네트워크 | [network](network/) | 8 |
-| 시스템 설계 | [system-design](system-design/) | 5 |
+| 시스템 설계 | [system-design](system-design/) | 6 |
 | 데이터베이스 | database/ | 0 |
 
 ## 문서 목록
@@ -38,6 +38,7 @@
 | 2026-11-27 | 시스템 설계 | 데이터베이스 확장과 샤딩 (Read Replica · Shard Key · Consistent Hashing) | [보기](system-design/2026-11-27-database-scaling-sharding.md) |
 | 2026-11-28 | 시스템 설계 | 메시지 큐와 비동기 이벤트 파이프라인 (Backpressure · 멱등 컨슈머) | [보기](system-design/2026-11-28-message-queue-async-pipeline.md) |
 | 2026-11-29 | 시스템 설계 | 처리율 제한기 (Rate Limiter · Token Bucket · Redis 분산 구현) | [보기](system-design/2026-11-29-rate-limiter-token-bucket-redis.md) |
+| 2026-11-30 | 시스템 설계 | 분산 락과 펜싱 토큰 (DB 락 · Redis 락 · 만료 함정) | [보기](system-design/2026-11-30-distributed-lock-fencing-token.md) |
 
 ## 작성 규칙
 
