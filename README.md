@@ -11,7 +11,7 @@
 | 운영체제 | [operating-system](operating-system/) | 8 |
 | 네트워크 | [network](network/) | 8 |
 | 시스템 설계 | [system-design](system-design/) | 8 |
-| 데이터베이스 | database/ | 0 |
+| 데이터베이스 | [database](database/) | 1 |
 
 ## 문서 목록
 
@@ -41,6 +41,7 @@
 | 2026-11-30 | 시스템 설계 | 분산 락과 펜싱 토큰 (DB 락 · Redis 락 · 만료 함정) | [보기](system-design/2026-11-30-distributed-lock-fencing-token.md) |
 | 2026-12-01 | 시스템 설계 | 분산 데이터 일관성 (Transactional Outbox · Saga 패턴) | [보기](system-design/2026-12-01-distributed-consistency-outbox-saga.md) |
 | 2026-12-02 | 시스템 설계 | 장애 격리와 복원력 패턴 (Timeout · Jitter Retry · Circuit Breaker · Bulkhead) | [보기](system-design/2026-12-02-resilience-timeout-retry-circuit-breaker.md) |
+| 2026-12-03 | 데이터베이스 | B+Tree 인덱스와 실행 계획 (EXPLAIN · 커버링 인덱스 · 카디널리티) | [보기](database/2026-12-03-btree-index-execution-plan.md) |
 
 ## 작성 규칙
 
